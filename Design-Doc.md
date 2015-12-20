@@ -1,8 +1,27 @@
 This page documents the design decisions that were made while designing Cinchcli and will provide historical context for the project. 
 
+### Idea
+The main idea behind this project is to provide developers a joyful way to develop CLI tools that follow standard UNIX conventions. I have built quite a few CLI tools for my own personal projects. But what I realized is that it is really hard to build consistent CLI tools that follow standard UNIX conventions and offer a great experience to the users. So I decided to dedicate a little bit of my time solving this problem. I identified the main culprit which causes most of the problems in building CLI tools. The culprit is the CLI parsing library. The motivation section documents my troubles with the currently available CLI parsing libraries. 
+
 ### Motivation
 The main motivation for the project was my trouble in identifying a good command line parsing library for Ruby. I started using OptionParser, the default library provided by Ruby. I wasn't really satisfied with it. Then I tried Docopts. It was a good effort in producing an opinionated command line parsing library. But I really didn't like the way Docopts required me to declare commands and options. I really wanted a library that took a declarative approach to CLI parsing. Since parsing CLI options is intertwined with the CLI tool you are building, I wanted something that could take the specifications of the tool that I was building and could parse any CLI input against my tool's specifications. I started wondering if I can standardize my error messages and help messages across all of my tools. After a lot of searching, I decided it was time to build that library myself and that's how Cinchcli was born. 
 
 ### History
-Cinchcli was initially called simple_cli. I prototyped the first version on a project I was writing called simple_configure. Once I found the feature set satisfactory, I extracted it the CLI parsing library of simple_configure out of that project and made it its own project and called it simple_cli. The name simple_cli was supposed to indicate its roots in the simple_configure project. But I started disliking the name very much, so I renamed this project to Cinchcli. 
+Cinchcli was initially called simple_cli. I prototyped the first version on a project I was writing called simple_configure. Once I found the feature set satisfactory, I extracted it the CLI parsing library of simple_configure out of that project and made it its own project and called it simple_cli. The name simple_cli was supposed to indicate its roots in the simple_configure project. But I started disliking the name very much, so I renamed this project to Cinchcli.
+
+### Feature Set
+The following are the features that I wanted to have in this new CLI parsing library
+
+* Automatically generated tool help message
+* Automatically generated help messages for every command
+* Automatic type checking for each CLI input
+* Automatically generated error messages for each invalid CLI input
+* Default values for CLI commands
+* Fuzzy search for possibly misspelled commands
+* Automatic tab autocompletion support for commands 
+
+### Architecture
+The fundamental requirement for Cinchcli library is the specification of the tool that you want to create. Using this specification, the library can provide all of the features listed above. But how can a developer provide this specification to the library? I chose the JSON file format for the specification. The main reason for choosing JSON is that it is a language agnostic file format. Separating out the tool specifications (provided in JSON file) from your actual implementation (in Ruby) provides good separation of concerns. You can easily change your implementation with out worrying about whether or not you have broken the parsing code. 
+
+
 
