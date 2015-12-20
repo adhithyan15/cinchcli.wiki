@@ -1,0 +1,1 @@
+Welcome to Cinchcli Wiki! You will find some really useful information on how to get up and running with Cinchcli. I have worked really hard on documenting everything as possible. If you find something missing, please feel free to create an issue and I will take a look immediately. 
