@@ -1,4 +1,3 @@
-## Design Doc
 This page documents the design decisions that were made while designing Cinchcli and will provide historical context for the project. 
 
 ### Motivation
