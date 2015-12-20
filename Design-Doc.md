@@ -29,7 +29,7 @@ In the following sections, I have provided details on the **Tool Specifications*
 As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose.  
 
 * **name** (type: String, required: true) - Name of your tool. Shown in help and error messages
-* **description** (type: String, required: true) - Description of your tool. Shown in help message. 
+* **description** (type: String/type: Array, required: true) - Description of your tool. Shown in help message. Also supports multi line descriptions through the use of JSON arrays of strings.  
 
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
