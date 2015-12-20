@@ -26,12 +26,13 @@ The fundamental requirement for Cinchcli library is the specification of the too
 In the following sections, I have provided details on the **Tool Specifications**, **Help Message Format**, **Error Message Format** and **Cinchcli Errors**. Please read through them carefully to understand the library code as it is implemented based on this design doc. 
 
 ### Tool Specification
-As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose. This section also specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications. 
+As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose.  
 
 * **name** (type: String, required: true) - Name of your tool. Shown in help and error messages
 * **description** (type: String, required: true) - Description of your tool. Shown in help message. 
 
-##### Errors
+### Errors
+This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. 
