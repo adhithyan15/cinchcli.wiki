@@ -23,5 +23,3 @@ The following are the features that I wanted to have in this new CLI parsing lib
 ### Architecture
 The fundamental requirement for Cinchcli library is the specification of the tool that you want to create. Using this specification, the library can provide all of the features listed above. But how can a developer provide this specification to the library? I chose the JSON file format for the specification. The main reason for choosing JSON is that it is a language agnostic file format. Separating out the tool specifications (provided in JSON file) from your actual implementation (in Ruby) provides good separation of concerns. You can easily change your implementation with out worrying about whether or not you have broken the parsing code. 
 
-
-
