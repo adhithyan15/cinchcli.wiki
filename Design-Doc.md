@@ -23,11 +23,15 @@ The following are the features that I wanted to have in this new CLI parsing lib
 ### Architecture
 The fundamental requirement for Cinchcli library is the specification of the tool that you want to create. Using this specification, the library can provide all of the features listed above. But how can a developer provide this specification to the library? I chose the JSON file format for the specification. The main reason for choosing JSON is that it is a language agnostic file format. Separating out the tool specification from your actual implementation provides good separation of concerns. You can easily change your implementation with out worrying about whether or not you have broken the parsing code. Once the tool specifications are provided to the library, then the library parses the specifications and if the parsing is successful, then the specifications are used to produce help messages, error messages and validate any input provided to the CLI tool. The output of the Cinchcli library is a hash which provides a hash of attributes for each command. Your CLI tool code can take this hash as input and do its magic! 
 
-#### Tool Specification
+In the following sections, I have provided details on the **Tool Specifications**, **Help Message Format**, **Error Message Format** and **Cinchcli Errors**. Please read through them carefully to understand the library code as it is implemented based on this design doc. 
+
+### Tool Specification
 As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose. This section also specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications. 
 
 * **name** (type: String, required: true) - Name of your tool. Shown in help and error messages
 * **description** (type: String, required: true) - Description of your tool. Shown in help message. 
+
+##### Errors
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. 
