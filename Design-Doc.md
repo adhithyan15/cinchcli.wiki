@@ -34,5 +34,13 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
+* JSONFileNameNullError - A null JSON file name provided
+* JSONFileNameNotStringError - A non String JSON file name provided
+* JSONFileNameEmptyError - An empty JSON file name provided
+* JSONFileNonExistantError - A non existent path to JSON file provided
+* JSONFileCorruptedError - A corrupted JSON file provided
+* UnParsableJSONFileError - A unparsable JSON file provided
+* NullARGVError - A null ARGV provided as input to CinchCliBuilder constructor
+
 ### Porting
-Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. 
+Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
