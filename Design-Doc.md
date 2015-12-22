@@ -41,6 +41,7 @@ This section specifies the list of errors that you as a developer of the tool mi
 * InAccessibleJSONFileError - An inaccessible JSON file provided or the file is corrupted
 * UnParsableJSONFileError - A unparsable JSON file provided
 * NullARGVError - A null ARGV provided as input to CinchCliBuilder constructor
+* EmptyJSONSpecificationsFileError - A valid but empty JSON file has been provided as the specifications for the CinchCliBuilder constructor. 
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
