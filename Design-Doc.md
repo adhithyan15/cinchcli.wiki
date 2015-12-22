@@ -38,7 +38,7 @@ This section specifies the list of errors that you as a developer of the tool mi
 * JSONFileNameNotStringError - A non String JSON file name provided
 * JSONFileNameEmptyError - An empty JSON file name provided
 * JSONFileNonExistantError - A non existent path to JSON file provided
-* JSONFileCorruptedError - A corrupted JSON file provided
+* InAccessibleJSONFileError - An inaccessible JSON file provided or the file is corrupted
 * UnParsableJSONFileError - A unparsable JSON file provided
 * NullARGVError - A null ARGV provided as input to CinchCliBuilder constructor
 
