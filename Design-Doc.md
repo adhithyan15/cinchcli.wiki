@@ -30,7 +30,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 
 * **name** (type: String, required: true) - Name of your tool. Shown in help and error messages
 * **description** (type: String/type: Array, required: true) - Description of your tool. Shown in help message. Also supports multi line descriptions through the use of JSON arrays of strings.
-* **global_command** (type: Boolean, default: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
+* **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
 
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
