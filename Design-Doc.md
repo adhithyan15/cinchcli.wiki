@@ -28,7 +28,7 @@ In the following sections, I have provided details on the **Tool Specifications*
 ### Tool Specification
 As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose.  
 
-* **name** (type: String, required: true) - Name of your tool. Shown in help and error messages
+* **name** (type: String, required: true) - Name of your tool. Shown in help and error messages. Spaces in the front and rear of the string are automatically truncated. 
 * **description** (type: String/type: Array, required: true) - Description of your tool. Shown in help message. Also supports multi line descriptions through the use of JSON arrays of strings.
 * **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
 
@@ -45,6 +45,8 @@ This section specifies the list of errors that you as a developer of the tool mi
 * EmptyJSONSpecsFileError - A valid but empty JSON file has been provided as the specifications for the CinchCliBuilder constructor. 
 * NoNameFieldInJSONSpecsFileError - Required name field missing in the JSON specifications file
 * NameFieldInJSONSpecsFileNotStringError - A non String type has been specified for the name field
+* NameFieldInJSONSpecsFileHasEmptyStringError - An empty String specified for the name field
+* NameFieldInJSONSpecsFileHasSpacesInBetweenError - The String specified for the name field is either made up of multiple words or there is a space in between. 
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
