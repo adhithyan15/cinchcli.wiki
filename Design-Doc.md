@@ -34,6 +34,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 * **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
 * **default_help_messages_on** (type: Boolean, default: true, required: false) - By default Cinchcli handles help messages for you. But if you want to handle the help messages yourself, please force this field to false. This means that you need to manually register *--help*,*-h* and *help* commands in your JSON file and implement those commands in your Ruby code. 
 * **default_version_messages_on** (type: Boolean, default: true, required: false) - By default Cinchcli handles version messages for you. But if you want to handle the version messages yourself, please force this field to false. This means that you need to manually register *--version*,*-v* and *version* commands in your JSON file and implement those commands in your Ruby code. 
+* **commands** (type: Array, required: false) - You need to specify all of your CLI tool's commands as a JSON object inside this array. 
 
 ### Help Message
 There are two kinds of help messages that are produced by Cinchcli library. They are
