@@ -38,6 +38,7 @@ There are two kinds of help messages that are produced by Cinchcli library. They
 * Overall help message
 * Command Specific Help Message
 These two types of help messages take a different format. I have explained their differences in the next two subsections. Both types have been heavily inspired by awesome help messages in git, docker, etc. 
+
 #### Overall Help Message
 
 #### Command Specific Help Message
