@@ -53,9 +53,9 @@ usage: {name}
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
-* JSONFileNameNullError - A null JSON file name provided
-* JSONFileNameNotStringError - A non String JSON file name provided
-* JSONFileNameEmptyError - An empty JSON file name provided
+* **JSONFileNameNullError** - A null JSON file name provided
+* **JSONFileNameNotStringError** - A non String JSON file name provided
+* **JSONFileNameEmptyError** - An empty JSON file name provided
 * JSONFileNonExistantError - A non existent path to JSON file provided
 * InAccessibleJSONFileError - An inaccessible JSON file provided or the file is corrupted
 * UnParsableJSONFileError - A unparsable JSON file provided
@@ -63,10 +63,10 @@ This section specifies the list of errors that you as a developer of the tool mi
 * EmptyJSONSpecsFileError - A valid but empty JSON file has been provided as the specifications for the CinchCliBuilder constructor. 
 * NoNameFieldInJSONSpecsFileError - Required name field missing in the JSON specifications file
 * NameFieldInJSONSpecsFileNotStringError - A non String type has been specified for the name field
-* NameFieldInJSONSpecsFileHasEmptyStringError - An empty String specified for the name field
-* NameFieldInJSONSpecsFileHasSpacesInBetweenError - The String specified for the name field is either made up of multiple words or there is a space in between. 
-* DescriptionFieldInJSONSpecsFileNotStringOrArrayOfStringsError - The value specified for the description field contains a non String or non Array of Strings as the value. 
-* 
+* **NameFieldInJSONSpecsFileHasEmptyStringError** - An empty String specified for the name field
+* **NameFieldInJSONSpecsFileHasSpacesInBetweenError** - The String specified for the name field is either made up of multiple words or there is a space in between. 
+* **DescriptionFieldInJSONSpecsFileNotStringOrArrayOfStringsError** - The value specified for the description field contains a non String or non Array of Strings as the value. 
+
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
