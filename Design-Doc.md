@@ -72,6 +72,8 @@ This section specifies the list of errors that you as a developer of the tool mi
 * **DescriptionFieldInJSONSpecsFileHasEmptyArrayError** - An empty Array specified for the description field
 * **DescriptionFieldInJSONSpecsFileHasArrayWithNonStringElementsError** - An array with non String elements have been provided for the description field. 
 * **NoVersionFieldInJSONSpecsFileError** - Required version field missing in the JSON specifications file
+* **VersionFieldInJSONSpecsFileNotStringError** - A non String type has been specified for the version field
+* **VersionFieldInJSONSpecsFileHasEmptyStringError** - An empty String specified for the version field
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
