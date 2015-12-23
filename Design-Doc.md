@@ -28,7 +28,7 @@ In the following sections, I have provided details on the **Tool Specifications*
 ### Tool Specification
 As mentioned previously, the tool specification needs to be provided as a JSON file. This section specifies the list of keys that can be present in the tool specification and describes their purpose.  
 
-* **name** (type: String, required: true) - Name of your tool. Shown in help and error messages. Spaces in the front and rear of the string are automatically truncated. 
+* **name** (type: String, required: true) - Name of your tool. Shown in help and error messages. Spaces in the front and rear of the string are automatically truncated and the String is converted to lower case automatically. 
 * **description** (type: String/type: Array, required: true) - Description of your tool. Shown in help message. Also supports multi line descriptions through the use of JSON arrays of strings.
 * **version** (type: String, required: true) - Version of the CLI tool that is currently installed. 
 * **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
