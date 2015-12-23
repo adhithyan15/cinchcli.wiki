@@ -56,13 +56,13 @@ This section specifies the list of errors that you as a developer of the tool mi
 * **JSONFileNameNullError** - A null JSON file name provided
 * **JSONFileNameNotStringError** - A non String JSON file name provided
 * **JSONFileNameEmptyError** - An empty JSON file name provided
-* JSONFileNonExistantError - A non existent path to JSON file provided
-* InAccessibleJSONFileError - An inaccessible JSON file provided or the file is corrupted
-* UnParsableJSONFileError - A unparsable JSON file provided
-* NullARGVError - A null ARGV provided as input to CinchCliBuilder constructor
-* EmptyJSONSpecsFileError - A valid but empty JSON file has been provided as the specifications for the CinchCliBuilder constructor. 
-* NoNameFieldInJSONSpecsFileError - Required name field missing in the JSON specifications file
-* NameFieldInJSONSpecsFileNotStringError - A non String type has been specified for the name field
+* **JSONFileNonExistantError** - A non existent path to JSON file provided
+* **InAccessibleJSONFileError** - An inaccessible JSON file provided or the file is corrupted
+* **UnParsableJSONFileError** - A unparsable JSON file provided
+* **NullARGVError** - A null ARGV provided as input to CinchCliBuilder constructor
+* **EmptyJSONSpecsFileError** - A valid but empty JSON file has been provided as the specifications for the CinchCliBuilder constructor. 
+* **NoNameFieldInJSONSpecsFileError** - Required name field missing in the JSON specifications file
+* **NameFieldInJSONSpecsFileNotStringError** - A non String type has been specified for the name field
 * **NameFieldInJSONSpecsFileHasEmptyStringError** - An empty String specified for the name field
 * **NameFieldInJSONSpecsFileHasSpacesInBetweenError** - The String specified for the name field is either made up of multiple words or there is a space in between. 
 * **DescriptionFieldInJSONSpecsFileNotStringOrArrayOfStringsError** - The value specified for the description field contains a non String or non Array of Strings as the value. 
