@@ -30,7 +30,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 
 * **name** (type: String, required: true) - Name of your tool. Shown in help and error messages. Spaces in the front and rear of the string are automatically truncated and the String is converted to lower case automatically. 
 * **description** (type: String/type: Array, required: true) - Description of your tool. Shown in help message. Also supports multi line descriptions through the use of JSON arrays of strings. If you use an array of Strings, all the strings will be appended together to form a single large String. No new line characters will be added. So provide your own new line characters if you want the output to span several lines. 
-* **version** (type: String, required: true) - Version of the CLI tool that is currently installed. Version field uses a String type instead of the float type available in JSON for flexibility. You cannot specify version numbers like "0.11.1" using float data type. That's why the String type is used. 
+* **version** (type: String, required: true) - Version of the CLI tool that is currently installed. Version field uses a String type instead of the float type available in JSON for flexibility. You cannot specify version numbers like "0.11.1" using float data type. That's why the String type is used. Since version strings can include beta, rc, alpha and other complex patterns, the contents of the version strings are not checked for correctness. So please make sure that you are providing the correct version string as Cinchcli will show the user what you have in the JSON file. 
 * **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
 * **default_help_messages_on** (type: Boolean, default: true, required: false) - By default Cinchcli handles help messages for you. But if you want to handle the help messages, please force this field to false. This means that you need to manually register *--help*,*-h* and *help* commands in your JSON file and implement those commands in your Ruby code. 
 
@@ -53,8 +53,8 @@ usage: {name}
 
 #### Command Specific Help Message
 
-### Errors
-This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
+### Cinchcli Errors
+This library is written in Ruby, a dynamically typed language. I have done my best to manually check the types of your input JSON specifications file. This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
 * **JSONFileNameNullError** - A null JSON file name provided
 * **JSONFileNameNotStringError** - A non String JSON file name provided
