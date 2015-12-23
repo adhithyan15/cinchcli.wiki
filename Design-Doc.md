@@ -55,7 +55,7 @@ This section specifies the list of errors that you as a developer of the tool mi
 
 * **JSONFileNameNullError** - A null JSON file name provided
 * **JSONFileNameNotStringError** - A non String JSON file name provided
-* **JSONFileNameEmptyError** - An empty JSON file name provided
+* **JSONFileNameEmptyError** - An empty String has been provided for the JSON file name
 * **JSONFileNonExistantError** - A non existent path to JSON file provided
 * **InAccessibleJSONFileError** - An inaccessible JSON file provided or the file is corrupted
 * **UnParsableJSONFileError** - A unparsable JSON file provided
