@@ -36,14 +36,20 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 ### Help Message
 There are two kinds of help messages that are produced by Cinchcli library. They are
 
-* Overall help message
+* Overall Help Message
 * Command Specific Help Message
 
 These two types of help messages take a different format. I have explained their differences in the next two subsections. Both types have been heavily inspired by awesome help messages in git, docker, etc. 
 
 #### Overall Help Message
+The Overall Help Message takes the following form. I want everyone who is reading this doc to keep in mind that format is still undergoing changes. So the format might change in future releases. 
+
+```
+usage: {name}
+```
 
 #### Command Specific Help Message
+
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
