@@ -47,6 +47,8 @@ The Overall Help Message takes the following form. I want everyone who is readin
 
 ```
 usage: {name}
+
+{description}
 ```
 
 #### Command Specific Help Message
