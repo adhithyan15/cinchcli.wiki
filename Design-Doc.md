@@ -65,6 +65,7 @@ This section specifies the list of errors that you as a developer of the tool mi
 * **NameFieldInJSONSpecsFileNotStringError** - A non String type has been specified for the name field
 * **NameFieldInJSONSpecsFileHasEmptyStringError** - An empty String specified for the name field
 * **NameFieldInJSONSpecsFileHasSpacesInBetweenError** - The String specified for the name field is either made up of multiple words or there is a space in between. 
+* **NoDescriptionFieldInJSONSpecsFileError** - Required description field missing in the JSON specifications file
 * **DescriptionFieldInJSONSpecsFileNotStringOrArrayOfStringsError** - The value specified for the description field contains a non String or non Array of Strings as the value. 
 
 
