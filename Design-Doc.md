@@ -33,6 +33,14 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 * **version** (type: String, required: true) - Version of the CLI tool that is currently installed. 
 * **global_command** (type: Boolean, default: false, required: false) - By default running the name of your tool as a command will trigger a help message. If you don't want that behavior, please force this field to be true. 
 
+### Help Message
+There are two kinds of help messages that are produced by Cinchcli library. They are
+* Overall help message
+* Command Specific Help Message
+These two types of help messages take a different format. I have explained their differences in the next two subsections. Both types have been heavily inspired by awesome help messages in git, docker, etc. 
+#### Overall Help Message
+
+#### Command Specific Help Message
 ### Errors
 This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
