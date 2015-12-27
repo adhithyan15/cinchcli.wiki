@@ -36,7 +36,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
 * **default_version_messages_on** (type: Boolean, default: true, required: false) - By default Cinchcli handles version messages for you. But if you want to handle the version messages yourself, please force this field to false. This means that you need to manually register *--version*,*-v* and *version* commands in your JSON file and implement those commands in your Ruby code. 
 * **commands** (type: Array, required: false) - You need to specify all of your CLI tool's commands as a JSON object inside this array. Each object inside the array can contain the following fields
     1. **shorthand** (type: String) - Shorthand commands are Cinchcli's lingua franca for single hyphen options. You don't have to specify the single hyphen. It will be automatically added. For example, you want "-l" as an option, then you would specify `"shorthand": "l"`. 
-    2. **longhand** (type: String) - Longhand commands are Cinchcli's lingua franca for two hyphen options. You don't have to specify the two hyphens. It will be automatically added. 
+    2. **longhand** (type: String) - Longhand commands are Cinchcli's lingua franca for two hyphen options. You don't have to specify the two hyphens. It will be automatically added. For example, you want "--logical" as an option, then you would specify `"longhand": "logical"`. 
 
 ### Help Message
 There are two kinds of help messages that are produced by Cinchcli library. They are
