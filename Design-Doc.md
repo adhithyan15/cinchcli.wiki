@@ -104,6 +104,9 @@ This library is written in Ruby, a dynamically typed language. I have done my be
 * **NoVersionFieldInJSONSpecsFileError** - Required version field missing in the JSON specifications file
 * **VersionFieldInJSONSpecsFileNotStringError** - A non String type has been specified for the version field
 * **VersionFieldInJSONSpecsFileHasEmptyStringError** - An empty String specified for the version field
+* **DefaultHelpMessagesOnFieldInJSONSpecsFileHasNonBooleanValueError** - A non Boolean value has been specified for the default_help_messages_on field. 
+* **DefaultVersionMessagesOnFieldInJSONSpecsFileHasNonBooleanValueError** - A non Boolean value has been specified for the default_version_messages_on field. 
+* **CommandsFieldInJSONSpecsFileHasNonArrayValueError** - A non array value has been specified for the commands field. 
 
 ### Porting
 Even though this library is implemented in Ruby, there is nothing preventing it from being ported to other languages. The only requirement is that the language you are trying to port to must have a JSON parsing library. I am currently working on a port to Node.js based on this design doc. You can follow the progress on https://github.com/adhithyan15/cinchcli-node
