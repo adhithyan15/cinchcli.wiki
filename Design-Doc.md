@@ -58,7 +58,7 @@ usage: {name}
 ### Error Messages
 Cinchcli automatically produces error messages on wide variety of circumstances. The following circumstances are automatically handled for you. 
 
-* If no commands have been specified and no global argument capture has not been enabled. 
+* If no commands have been specified and global argument capture has not been enabled. 
 
 #### Error Message Format
 All CLI tools using the Cinchcli library have the exact same error messages. Cinchcli also throws in automatic fuzzy search based misspelling suggestions for users in each error message. 
