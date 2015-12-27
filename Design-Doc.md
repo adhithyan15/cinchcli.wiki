@@ -55,6 +55,27 @@ usage: {name}
 
 #### Command Specific Help Message
 
+### Error Messages
+Cinchcli automatically produces error messages on wide variety of circumstances. The following circumstances are automatically handled for you. 
+
+* If no commands have been specified and no global argument capture has not been enabled. 
+
+#### Error Message Format
+All CLI tools using the Cinchcli library have the exact same error messages. Cinchcli also throws in automatic fuzzy search based misspelling suggestions for users in each error message. 
+
+The format of the error message for a specific invalid command is 
+
+```
+{name}: {command} is not a {name} command. See '{name} --help'.
+
+Did you mean one of these?
+        {suggested_command}
+        {suggested_command2}
+                ...
+                ...
+                ...
+                ...
+```
 ### Cinchcli Errors
 This library is written in Ruby, a dynamically typed language. I have done my best to manually check the types of your input JSON specifications file. This section specifies the list of errors that you as a developer of the tool might run into while developing your tool based on the errors in your specifications.
 
