@@ -38,6 +38,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
     1. **shorthand** (type: String) - Shorthand commands are Cinchcli's lingua franca for single hyphen options. You don't have to specify the single hyphen. It will be automatically added. For example, you want "-l" as an option, then you would specify `"shorthand": "l"`. 
     2. **longhand** (type: String) - Longhand commands are Cinchcli's lingua franca for two hyphen options. You don't have to specify the two hyphens. It will be automatically added. For example, you want "--logical" as an option, then you would specify `"longhand": "logical"`. 
     3. **plain** (type: String) - Plain commands are commands that are not used as options. For example, you want to have a command `test` in your tool, then you will specify `"plain": "test"`. 
+
 ### Help Message
 There are two kinds of help messages that are produced by Cinchcli library. They are
 
