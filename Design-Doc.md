@@ -38,7 +38,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
     2. **long-option** (type: String) - Long Option commands are Cinchcli's way of expressing two hyphen options. You don't have to specify the two hyphens. It will be automatically added. For example, you want "--logical" as an option, then you would specify `"long-option": "logical"`. 
     3. **plain** (type: String) - Plain commands are commands that are not used as options. For example, you want to have a command `test` in your tool, then you will specify `"plain": "test"`. 
     4. **global_command** (type: Boolean) - If an user runs just the name of your CLI tool, a help message will be shown. If you don't want that behavior and you have an use case for the global command, please force this to be true. 
-    4. You need to specify **at least one** of the above fields. You can specify all of them in a command object. But not all of them are required. **Each shorthand, longhand and plain field values must be unique**. If you use **global_command**, then no other fields (short-option, long-option and plain) must be specified. 
+    4. You need to specify **at least one** of the above fields. You can specify all of them in a command object. But not all of them are required. **Each short-option, long-option and plain field values must be unique**. If you use **global_command**, then no other fields (short-option, long-option and plain) must be specified. 
     5. **description** (type: String, required: true) - All commands are required to have a description of the command. This will be used in the command specific help message. 
 
 ### Help Message
