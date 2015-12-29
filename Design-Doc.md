@@ -40,7 +40,7 @@ As mentioned previously, the tool specification needs to be provided as a JSON f
     4. **global_command** (type: Boolean) - If an user runs just the name of your CLI tool, a help message will be shown. If you don't want that behavior and you have an use case for the global command, please force this to be true. 
     4. You need to specify **at least one** of the above fields. You can specify all of them in a command object. But not all of them are required. **Each short-option, long-option and plain field values must be unique**. If you use **global_command**, then no other fields (short-option, long-option and plain) must be specified. 
     5. **alias** (type: Array, required: false) - If you have specified a **plain** command, then you have the option of using aliases. You can specify an Array of Strings as aliases. If anyone of those aliases are specified, Cinchcli will automatically set the plain alias to true and capture arguments if any. 
-    5. **description** (type: String, required: true) - All commands are required to have a description of the command. This will be used in the command specific help message. 
+    5. **description** (type: String/Array, required: true) - All commands are required to have a description of the command. This will be used in the command specific help message. Similar to the tool description message, this can be specified either as a String or an Array of Strings. 
 
 ### Help Message
 There are two kinds of help messages that are produced by Cinchcli library. They are
